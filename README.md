@@ -51,26 +51,6 @@ This project presents a Power BI dashboard built using survey data collected fro
 
 ---
 
-## 📂 Repository Structure
-
-```
-📦 data-professional-survey-powerbi-dashboard
- ├── Data Professional Survey Breakdown Dashboard.pbix
- ├── README.md
- └── screenshots
-      └── dashboard.png
-```
-
----
-
-## 📸 Dashboard Preview
-
-> Add a screenshot of your dashboard here.
-
-![Dashboard Preview](screenshots/dashboard.png)
-
----
-
 ## 🚀 How to View
 
 1. Download this repository.
@@ -94,8 +74,4 @@ This project presents a Power BI dashboard built using survey data collected fro
 
 ## 👤 Author
 
-**Your Name**
-
-LinkedIn: https://linkedin.com/in/yourprofile
-
-GitHub: https://github.com/yourusername
+**Raja M. Umair**
